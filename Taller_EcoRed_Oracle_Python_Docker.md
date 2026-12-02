@@ -209,6 +209,7 @@ En la instancia de OCI, selecciona **Database connection**. En **TLS authenticat
 ```powershell
 Copy-Item .env.example .env
 ```
+<img width="959" height="203" alt="image" src="https://github.com/user-attachments/assets/de62eeeb-5544-494f-91bf-5205b8fbd16b" />
 
 Abre `.env` y reemplaza los valores de ejemplo:
 
@@ -217,6 +218,7 @@ DB_USER=ECORED
 DB_PASSWORD=REEMPLAZAR
 DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 ```
+<img width="1179" height="171" alt="image" src="https://github.com/user-attachments/assets/56ca36bb-12f5-4176-9aac-8bf75d83e332" />
 
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
 
