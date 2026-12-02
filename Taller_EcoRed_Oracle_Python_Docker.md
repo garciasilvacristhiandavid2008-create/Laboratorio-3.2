@@ -209,7 +209,7 @@ En la instancia de OCI, selecciona **Database connection**. En **TLS authenticat
 ```powershell
 Copy-Item .env.example .env
 ```
-<img width="959" height="203" alt="image" src="https://github.com/user-attachments/assets/de62eeeb-5544-494f-91bf-5205b8fbd16b" />
+
 
 Abre `.env` y reemplaza los valores de ejemplo:
 
@@ -230,6 +230,7 @@ Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa 
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
+<img width="959" height="203" alt="image" src="https://github.com/user-attachments/assets/80347ba5-560d-4f18-a862-bc23544556b5" />
 
 ### Paso 4.2. Ejecutar el backend
 
