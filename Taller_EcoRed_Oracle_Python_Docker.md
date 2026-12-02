@@ -153,6 +153,8 @@ Las claves primarias identifican los registros. La clave foránea garantiza que 
 SELECT * FROM empresas;
 SELECT * FROM materiales;
 ```
+<img width="1671" height="961" alt="image" src="https://github.com/user-attachments/assets/b8c2e0ee-49ee-46b8-af55-e74ec7684ceb" />
+
 
 Al principio estarán vacías. Comprueba también que pertenecen al usuario conectado:
 
