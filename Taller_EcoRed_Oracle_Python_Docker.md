@@ -83,6 +83,8 @@ Sin cerrar la sesión de ADMIN, abre **Administration > Database Users** en Data
 > 🎥 **Video de apoyo:** Creación Usuario Ecored y activar acceso web.
 >
 > [Ver video del procedimiento (5 minutos)](https://www.loom.com/share/c318aa37f94a4083a7c1ba9152fd332a)
+> <img width="1669" height="901" alt="image" src="https://github.com/user-attachments/assets/cd390967-64b7-4696-bf13-7ad6ffd04780" />
+
 
 
 ### Paso 1.5. Conectarse como ECORED
