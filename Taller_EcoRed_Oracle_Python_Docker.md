@@ -46,6 +46,8 @@ Frontend base: [EcoRed estática](https://github.com/adanbeltran/ecored-estatica
 | Password | Contraseña propia |
 
 Si Always Free no está disponible en la región principal de la cuenta, utiliza una instancia proporcionada por el docente. No contrates recursos de pago sin autorización.
+<img width="1667" height="767" alt="image" src="https://github.com/user-attachments/assets/092a17af-bc50-4a59-abbc-081ece6ed692" />
+
 
 ### Paso 1.2. Configurar el acceso a la base de datos
 
