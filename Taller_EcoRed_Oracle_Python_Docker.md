@@ -237,13 +237,14 @@ py -3.12 -m venv .venv
 ```powershell
 .\.venv\Scripts\python.exe app.py
 ```
+<img width="2125" height="496" alt="image" src="https://github.com/user-attachments/assets/fb40da00-475e-419b-bcfa-69f60b76b768" />
 
 Abre http://localhost:5000/api/estado. El resultado esperado es:
 
 ```json
 {"esquema":"ECORED","estado":"ok"}
 ```
-<img width="1310" height="308" alt="image" src="https://github.com/user-attachments/assets/8ffeb216-9b07-4c21-a382-f3ef1ede3955" />
+
 
 Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las credenciales.
 
