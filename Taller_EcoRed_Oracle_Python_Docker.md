@@ -262,6 +262,7 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 | Sector | Reciclaje |
 
 Pulsa **Guardar empresa**.
+<img width="1275" height="832" alt="image" src="https://github.com/user-attachments/assets/d8a25a6a-eed7-46de-bbb2-e3f1955a388d" />
 
 ### Paso 4.4. Registrar un material
 
@@ -276,6 +277,8 @@ En Materiales registra:
 | Ubicación | Bodega principal |
 
 Pulsa **Guardar publicación**.
+<img width="1361" height="768" alt="image" src="https://github.com/user-attachments/assets/4c651309-1581-4869-9d77-42761d8f358b" />
+
 
 ### Paso 4.5. Verificar la información en Oracle
 
@@ -293,6 +296,7 @@ SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
 FROM empresas e
 JOIN materiales m ON e.id_empresa = m.id_empresa;
 ```
+<img width="1167" height="896" alt="image" src="https://github.com/user-attachments/assets/08e7fd01-96f3-454a-be99-638bb4687055" />
 
 Detén el backend con `Ctrl+C`.
 
@@ -312,6 +316,9 @@ COPY frontend/ frontend/
 EXPOSE 5000
 CMD ["python", "app.py"]
 ```
+<img width="1574" height="672" alt="image" src="https://github.com/user-attachments/assets/2498b530-f2ff-4bd7-b2a7-379e80163e70" />
+
+
 
 `FROM` selecciona Python, `WORKDIR` establece la carpeta de trabajo, `COPY` copia archivos, `RUN` instala dependencias, `EXPOSE` documenta el puerto y `CMD` inicia el backend.
 
@@ -323,7 +330,8 @@ Abre Docker Desktop y ejecuta en la terminal:
 docker build -t ecored-oracle:v1 .
 docker images
 ```
-
+**<img width="1598" height="656" alt="image" src="https://github.com/user-attachments/assets/c6772233-daec-4796-adf4-8a8f48681025" />
+**
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
 
 ### Paso 5.3. Ejecutar el contenedor
@@ -331,6 +339,7 @@ En **Images** comprueba que aparezca `ecored-oracle:v1`.
 ```powershell
 docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env ecored-oracle:v1
 ```
+<img width="1258" height="848" alt="image" src="https://github.com/user-attachments/assets/e979cd6f-f55d-4016-affe-d9791c7efa05" />
 
 `-p` conecta el puerto 8080 local con el 5000 del contenedor. `--env-file` proporciona las variables de conexión sin incorporarlas a la imagen. En Docker Desktop selecciona **Containers** y comprueba el estado del contenedor.
 
