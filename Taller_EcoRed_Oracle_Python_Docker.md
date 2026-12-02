@@ -144,6 +144,7 @@ CREATE TABLE materiales (
         REFERENCES empresas (id_empresa)
 );
 ```
+<img width="827" height="664" alt="image" src="https://github.com/user-attachments/assets/972d4268-c492-46c7-a7e4-e0725b20e0d3" />
 
 Las claves primarias identifican los registros. La clave foránea garantiza que cada material pertenezca a una empresa existente. Oracle genera los identificadores automáticamente.
 
