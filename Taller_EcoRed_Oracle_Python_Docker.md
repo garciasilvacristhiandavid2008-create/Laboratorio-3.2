@@ -230,7 +230,7 @@ Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa 
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
-<img width="959" height="203" alt="image" src="https://github.com/user-attachments/assets/80347ba5-560d-4f18-a862-bc23544556b5" />
+<img width="1606" height="1009" alt="image" src="https://github.com/user-attachments/assets/425658bf-c618-41d5-a096-c1316bddbc38" />
 
 ### Paso 4.2. Ejecutar el backend
 
