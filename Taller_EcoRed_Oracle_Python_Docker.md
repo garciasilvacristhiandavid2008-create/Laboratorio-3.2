@@ -94,6 +94,7 @@ Cierra la sesión de ADMIN. Abre la URL copiada e ingresa con el usuario ECORED 
 ```sql
 SELECT USER FROM DUAL;
 ```
+<img width="1670" height="932" alt="image" src="https://github.com/user-attachments/assets/553c2f36-65dc-42b2-904e-4d702f9e11f4" />
 
 El resultado debe ser `ECORED`. No continúes si aparece `ADMIN`.
 
